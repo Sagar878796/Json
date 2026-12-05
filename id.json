@@ -140,7 +140,7 @@
   },
   {
     "id": "w4",
-    "name": "Willow Cricbuzz wbbl",
+    "name": "Willow Cricbuzz Bbl",
     "type": "iframe",
     "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HTP4WGML"
   },
@@ -407,7 +407,7 @@
     "id": "IOS",
     "name": "IndvNz",
     "type": "iframe",
-    "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url=https://in-mc-vod.fancode.com/mumbai/4250429_english_hls_bb65b3e9688148_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
+    "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url=https://in-mc-vod.fancode.com/mumbai/4251067_english_hls_2970bc51d028590_1ta-di_h264/index.m3u8"
   },
   {
     "id": "IOS2",
@@ -434,7 +434,7 @@
     "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url="
   },
   {
-    "id": "fc3",
+    "id": "fc4",
     "name": "Fancode Server 3",
     "type": "iframe",
     "iframeSrc": "https://sportlink-json.pages.dev/fc?url=https://in-mc-flive.fancode.com/mumbai/4248991_english_hls_3a5344c32478816_1ta-di_h264/1080p.m3u8?hdntl=Expires=1793202399~_GO=Generated~acl=/mumbai/4248991_english_hls_3a5344c32478816_1ta-di_h264/*~SessionID=fc-app_sportsguruand_de3_watcho_205960aa-8143-43~Signature=ATFKiJs1Xxv8fXdGHBm19hgjwJpyxHUGVgobJkCS3Ojsxn6aKpXSpwZZCTaPkMVS08CRfked6RsUu5jwd4c2b9ZEu4kH"

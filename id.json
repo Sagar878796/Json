@@ -118,7 +118,7 @@
     "id": "w6",
     "name": "Willow Cricbuzz Ilt20 2",
     "type": "iframe",
-    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HRL7ZT9P"
+    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HKSWFT94"
   },
   {
     "id": "zest",
@@ -494,6 +494,12 @@
     "iframeSrc": "https://sportlink-json.pages.dev/hin"
   },
   {
+    "id": "hin-sd",
+    "name": "Ind vs Sl - Star Sport 1 hin sd",
+    "type": "iframe",
+    "iframeSrc": "https://sportlink10-ajp.pages.dev/cc?id=362"
+  },
+  {
     "id": "hin-b",
     "name": "Ind vs Sl - Star Sport 1 hin -backup",
     "type": "iframe",
@@ -504,6 +510,12 @@
     "name": "Ind vs Sl - Star Sport 1 eng",
     "type": "iframe",
     "iframeSrc": "https://sportlink10-ajp.pages.dev/cc?id=1106"
+  },
+  {
+    "id": "eng-sd",
+    "name": "Ind vs Sl - Star Sport 1 eng sd",
+    "type": "iframe",
+    "iframeSrc": "https://sportlink10-ajp.pages.dev/cc?id=1142"
   },
   {
     "id": "tam",

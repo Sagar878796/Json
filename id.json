@@ -1,60 +1,60 @@
 [
   {
-    "id": "Eng",
+    "id": "Enggg",
     "name": "Ind vs Nz Match Sony Sports 1",
     "type": "iframe",
     "iframeSrc": "https://sportlink10-ajp.pages.dev/cc?id=162"
   },
   {
-    "id": "Eng-b",
+    "id": "Eng-bbb",
     "name": "Ind vs Nz Match Sony Sports 1 b",
     "type": "iframe",
     "iframeSrc": "https://sportlink-json.pages.dev/s1"
   },
   {
-    "id": "Hin",
+    "id": "Hinnnn",
     "name": "Ind vs Nz Match Sony Sports 3",
     "type": "iframe",
     "iframeSrc": "https://sportlink10-ajp.pages.dev/cc?id=892"
   },
   {
-    "id": "Hin-b",
+    "id": "Hin-bbb",
     "name": "Ind vs Nz Match Sony Sports 3 b",
     "type": "iframe",
     "iframeSrc": "https://sportlink-json.pages.dev/s3"
   },
   {
-    "id": "Tam",
+    "id": "Tammmm",
     "name": "Ind vs Nz Match Sony Sports 4 Tamil",
     "type": "iframe",
     "iframeSrc": "https://sportlink10-ajp.pages.dev/cc?id=3514"
   },
   {
-    "id": "Tam-b",
+    "id": "Tam-bbbb",
     "name": "Ind vs Nz Match Sony Sports 4 Tamil-b",
     "type": "iframe",
     "iframeSrc": "https://sportlink-json.pages.dev/s4ta"
   },
   {
-    "id": "Tel",
+    "id": "Telbbb",
     "name": "Ind vs Nz Match Sony Sports 4 Telugu",
     "type": "iframe",
     "iframeSrc": "https://sportlink10-ajp.pages.dev/cc?id=1773"
   },
   {
-    "id": "Tel-b",
+    "id": "Tel-bbbb",
     "name": "Ind vs Nz Match Sony Sports 4 Telugu b",
     "type": "iframe",
     "iframeSrc": "https://sportlink-json.pages.dev/s4t"
   },
   {
-    "id": "Kan",
+    "id": "Kannnnn",
     "name": "Ind vs Nz Match Sony Sports 4 kanada",
     "type": "iframe",
     "iframeSrc": "https://sportlink10-ajp.pages.dev/cc?id=3585"
   },
   {
-    "id": "Kan-b",
+    "id": "Kan-bbbb",
     "name": "Ind vs Nz Match Sony Sports 4 Kan b",
     "type": "iframe",
     "iframeSrc": "https://sportlink-json.pages.dev/s4k"
@@ -94,25 +94,25 @@
     "id": "w",
     "name": "Willow Cricbuzz Ind vs Nz Match",
     "type": "iframe",
-    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HT8ZJQ29"
+    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HMH452DJ"
   },
     {
     "id": "u1",
     "name": "ILT 20 Unite Sport 1",
     "type": "iframe",
-    "iframeSrc": "https://sportlink-json.pages.dev/U1"
+    "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url=https://in-mc-vod.fancode.com/mumbai/4251075_english_hls_caea77925577668_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
   },
    {
     "id": "u1-b",
     "name": "ILT 20 Unite Sport 1 Hindi",
     "type": "iframe",
-    "iframeSrc": "https://sportlink-json.pages.dev/u1"
+    "iframeSrc": "https://sportlink-json.pages.dev/"
   },
     {
     "id": "w5",
     "name": "Willow Cricbuzz Ilt20",
     "type": "iframe",
-    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HQDMN6TN"
+    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HQV2TGPS"
   },
    {
     "id": "w6",
@@ -130,7 +130,7 @@
     "id": "w2",
     "name": "Willow Cricbuzz Pak vs Srilanka",
     "type": "iframe",
-    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HTB7PT9G"
+    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HTGMH24X"
   },
   {
     "id": "w3",
@@ -142,13 +142,13 @@
     "id": "w4",
     "name": "Willow Cricbuzz Bbl",
     "type": "iframe",
-    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HTP4WGML"
+    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HRY82NS2"
   },
   {
     "id": "w7",
     "name": "Willow Ban vs Sa",
     "type": "iframe",
-    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HR68182Z"
+    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HRL1YW4J"
   },
    {
     "id": "w8",
@@ -275,7 +275,7 @@
     "id": "ios",
     "name": "Ind vs Nz Match Ios2",
     "type": "iframe",
-    "iframeSrc": "https://sportlink-json.pages.dev/ios?url=https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+    "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url=https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
   },
   {
     "id": "ios2",
@@ -350,25 +350,25 @@
     "iframeSrc": "https://sportlink10-ajp.pages.dev/cc2?id=STEN2"
   },
   {
-    "id": "Eng2",
+    "id": "Engggg2",
     "name": "Sony Sport2",
     "type": "iframe",
     "iframeSrc": "https://sportlink10-ajp.pages.dev/cc?id=891"
   },
   {
-    "id": "Eng2-b",
+    "id": "Eng2-bbbb",
     "name": "Sony Sport 2",
     "type": "iframe",
     "iframeSrc": "https://sportlink-json.pages.dev/s2"
   },
   {
-    "id": "Eng3",
+    "id": "Eng33333",
     "name": "Sony Sport5",
     "type": "iframe",
     "iframeSrc": "https://sportlink10-ajp.pages.dev/cc?id=155"
   },
   {
-    "id": "Eng3-b",
+    "id": "Eng3-bbbb",
     "name": "Sony Sport 5",
     "type": "iframe",
     "iframeSrc": "https://sportlink-json.pages.dev/s5"
@@ -543,9 +543,21 @@
   },
   {
     "id": "eng2",
-    "name": "Star Sport 2",
+    "name": "Star Sport 2 hd",
     "type": "iframe",
-    "iframeSrc": "https://sportlink-json.pages.dev/Eng2"
+    "iframeSrc": "https://sportlink10-ajp.pages.dev/cc?id=1109"
+  },
+  {
+    "id": "hin2-sd",
+    "name": "Star Sport 2 hin sd",
+    "type": "iframe",
+    "iframeSrc": "https://sportlink10-ajp.pages.dev/cc?id=1985"
+  },
+  {
+    "id": "eng2-sd",
+    "name": "Star Sport 2 sd",
+    "type": "iframe",
+    "iframeSrc": "https://sportlink10-ajp.pages.dev/cc?id=1141"
   },
   {
     "id": "tam2",

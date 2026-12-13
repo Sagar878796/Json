@@ -61,9 +61,9 @@
   },
   {
     "id": "p",
-    "name": "Ind vs Nz Prime English",
+    "name": "Ind vs Sl 50fps",
     "type": "iframe",
-    "iframeSrc": "https://sportlink10-ajp.pages.dev/trime2?id=amzn1.dv.gti.a1e6d88a-3339-4bc8-a282-5d8ae5894389"
+    "iframeSrc": "https://sportlink-json.pages.dev/drm?url=https://dice-live-oc.akamaized.net/hdntl=exp=1797184811~acl=%2fdash%2flive%2f2093789%2f219027-341186%2f*~id=650c7244-82d5-4bc3-8c1f-69704fde51f9~data=hdntl,aXA9MTgwLjE0OS4yMzEuNiZleHA9MTc5NzA5ODQzMyZzcmM9ZHZlLXBsYXllciZlaWQ9MTA2ODI2NSZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD16ZlZDV3p8ODM1OTE3YjEtOGFhNy00ODMxLTgyYTMtYjBkZjA4ZTg1MzU2JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=74a517762887161d8dd54074a365ab6ee4827c24a71895c2892969c62168c76b/dash/live/2093789/219027-341186/manifest-u.mpd|drmScheme=clearkey&drmLicense=9515397d82e34a4cabd3412b92bf2980:21fce02a6b2e4a3aab2cc173ca550f50"
   },
   {
     "id": "p-eng",
@@ -148,7 +148,7 @@
     "id": "w7",
     "name": "Willow Ban vs Sa",
     "type": "iframe",
-    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HRL1YW4J"
+    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HMJHK3GY"
   },
    {
     "id": "w8",
@@ -272,16 +272,16 @@
     "iframeSrc": "https://sportlink-json.pages.dev/star?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd|Cookie=__hdnea__=st=1794404941~exp=1794426541~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=030132c84800e12e4d19eedf0e3f8376efe4c60eb76b8913962b5ce6ba0f9da4&User-Agent=Virat&Referer=https://www.jiotv.com/&Origin=https://www.jiotv.com&drmScheme=clearkey&drmLicense=06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba,45825561f4ef516691a9e16d1d35dd1d:3951fe7fbf4b0b33e6246fc401f76797"
   },
    {
-    "id": "ios",
+    "id": "ios2",
     "name": "Ind vs Nz Match Ios2",
     "type": "iframe",
     "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url=https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
   },
   {
-    "id": "ios2",
-    "name": "Ind vs Nz Match Ios2",
+    "id": "ios",
+    "name": "Ind vssl ios",
     "type": "iframe",
-    "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url=https://in-mc-vod.fancode.com/mumbai/4250645_english_hls_388d64605956269_1ta-di_h264/index.m3u8"
+    "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url=https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8&referr=https://fancode.com"
   },
   {
     "id": "sony1",

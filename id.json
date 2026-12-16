@@ -63,7 +63,7 @@
     "id": "p",
     "name": "Ind vs Sl 50fps",
     "type": "iframe",
-    "iframeSrc": "https://sportlink-json.pages.dev/drm?url=https://dice-live-oc.akamaized.net/hdntl=exp=1797184811~acl=%2fdash%2flive%2f2093789%2f219027-341186%2f*~id=650c7244-82d5-4bc3-8c1f-69704fde51f9~data=hdntl,aXA9MTgwLjE0OS4yMzEuNiZleHA9MTc5NzA5ODQzMyZzcmM9ZHZlLXBsYXllciZlaWQ9MTA2ODI2NSZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD16ZlZDV3p8ODM1OTE3YjEtOGFhNy00ODMxLTgyYTMtYjBkZjA4ZTg1MzU2JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=74a517762887161d8dd54074a365ab6ee4827c24a71895c2892969c62168c76b/dash/live/2093789/219027-341186/manifest-u.mpd|drmScheme=clearkey&drmLicense=9515397d82e34a4cabd3412b92bf2980:21fce02a6b2e4a3aab2cc173ca550f50"
+    "iframeSrc": "https://sportlink-json.pages.dev/drm?url=https://dice-live-oc.akamaized.net/hdntl=exp=1797497071~acl=*dash%2flive%2f2093797%2f219026-341980%2f*!*dash%2flive%2f2093797-b%2f219026-341980-b%2f*!%2fv1%2fdashsegment%2f*~id=0d0ca650-c388-448f-8cd9-5b557c0d8df1~data=hdntl,dWlkPTMzMDE1MHxkY2Uuc2t5bnomc3JjPWRnZSZpcD0xNzIuNjkuMC4xNTUmZXhwPTE3OTc0OTcxMDAmZWlkPTIxOTAyNiZjaWQ9ZGNlLnNreW56Jm9pZD0zMTgmdHlwZT1MSVZFJmRhcD0w~hmac=1751e71e799402d4ac4ee5bace3bedb0a82d711f2004a3bb8000d82b1b3e7a2f/dash/live/2093797/219026-341980/manifest-d.mpd?|drmScheme=clearkey&drmLicense=25e014e933b441c9a96fa35f422be951:7b840be6e72347c484018232ac80a85a"
   },
   {
     "id": "p-eng",
@@ -94,7 +94,7 @@
     "id": "w",
     "name": "Willow Cricbuzz Ind vs Nz Match",
     "type": "iframe",
-    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HV1LXJBL"
+    "iframeSrc": "https://sportlink-json.pages.dev/drm?url=https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/j8xib6juxt/out/v1/8995dda87c3a4e4cbd276c8bf3388b12/cenc.mpd?|drmScheme=clearkey&drmLicense=9aca61d1dfc0022931f4862a2f9f1447:b46dd995bd7b5e84b39e252ab2282060"
   },
     {
     "id": "u1",
@@ -112,13 +112,13 @@
     "id": "w5",
     "name": "Willow Cricbuzz Ilt20",
     "type": "iframe",
-    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HQCN32F8"
+    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HTC92MLR"
   },
    {
     "id": "w6",
     "name": "Willow Cricbuzz Ilt20 2",
     "type": "iframe",
-    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HS7XS3TM"
+    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HKFMFNVB"
   },
   {
     "id": "zest",
@@ -293,7 +293,7 @@
     "id": "ios",
     "name": "Ind vssl ios",
     "type": "iframe",
-    "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url=https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8&referr=https://fancode.com"
+    "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url=https://in-mc-vod.fancode.com/mumbai/4251162_english_hls_7713744bb573888_1ta-di_h264/index.m3u8"
   },
   {
     "id": "sony1",
@@ -600,6 +600,12 @@
     "name": "Star Sport 2 eng2",
     "type": "iframe",
     "iframeSrc": "https://sportlink-json.pages.dev/eng2"
+  },
+  {
+    "id": "eng3",
+    "name": "Star Sport 3",
+    "type": "iframe",
+    "iframeSrc": "https://sportlink10-ajp.pages.dev/cc?id=1389"
   },
   {
     "id": "hindi",

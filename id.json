@@ -142,7 +142,7 @@
     "id": "w4",
     "name": "Willow Cricbuzz Bbl",
     "type": "iframe",
-    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HS8S7MKJ"
+    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HRCB1WXZ"
   },
   {
     "id": "w7",
@@ -188,9 +188,15 @@
   },
   {
     "id": "m",
-    "name": "Ramayana: Rise of a Legend",
+    "name": "Doomsday",
     "type": "iframe",
     "iframeSrc": "https://sportlink-json.pages.dev/movie"
+  },
+   {
+    "id": "m2",
+    "name": "Doomsday eng",
+    "type": "iframe",
+    "iframeSrc": "https://sportlink-json.pages.dev/movie2"
   },
     {
     "id": "m2",
@@ -293,7 +299,7 @@
     "id": "ios",
     "name": "Ind vssl ios",
     "type": "iframe",
-    "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url=https://in-mc-vod.fancode.com/mumbai/4251162_english_hls_7713744bb573888_1ta-di_h264/index.m3u8"
+    "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url=https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e647281_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
   },
   {
     "id": "sony1",
@@ -419,7 +425,7 @@
     "id": "IOS",
     "name": "IndvNz",
     "type": "iframe",
-    "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url=https://in-mc-vod.fancode.com/mumbai/4251067_english_hls_2970bc51d028590_1ta-di_h264/index.m3u8"
+    "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url=https://in-mc-vod.fancode.com/mumbai/4251270_english_hls_fa2e9057d920690_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
   },
   {
     "id": "IOS2",

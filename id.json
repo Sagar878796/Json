@@ -142,7 +142,7 @@
     "id": "w4",
     "name": "Willow Cricbuzz Bbl",
     "type": "iframe",
-    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HRCB1WXZ"
+    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HS7DZW7L"
   },
   {
     "id": "w7",
@@ -431,7 +431,7 @@
     "id": "IOS2",
     "name": "IndvNz2",
     "type": "iframe",
-    "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url=https://in-mc-vod.fancode.com/mumbai/4251058_english_hls_eefd7de0ee19658_1ta-di_h264/index.m3u8"
+    "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url=https://in-mc-vod.fancode.com/mumbai/4251080_english_hls_6be27b12a758623_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
   },
   {
     "id": "IOS3",

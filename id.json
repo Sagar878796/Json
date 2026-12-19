@@ -142,7 +142,7 @@
     "id": "w4",
     "name": "Willow Cricbuzz Bbl",
     "type": "iframe",
-    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HS7DZW7L"
+    "iframeSrc": "https://sportlink10-ajp.pages.dev/w?id=B0HSW8HVMF"
   },
   {
     "id": "w7",
@@ -299,7 +299,7 @@
     "id": "ios",
     "name": "Ind vssl ios",
     "type": "iframe",
-    "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url=https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e692856_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/"
+    "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url="
   },
   {
     "id": "sony1",

@@ -293,7 +293,7 @@
     "id": "ios2",
     "name": "Ind vs Nz Match Ios2",
     "type": "iframe",
-    "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url=https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+    "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url=https://streamflex.livetoons05.workers.dev/BB20GrandFinale/BB20Hin-Grand-Finale-SFlex-LittleCoder/master.m3u8"
   },
   {
     "id": "ios",
@@ -335,7 +335,7 @@
     "id": "ios3",
     "name": "Ind vs Nz Match Ios3",
     "type": "iframe",
-    "iframeSrc": "https://sportlink-json.pages.dev/ios?url=https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8"
+    "iframeSrc": "https://sportlink-json.pages.dev/IOS2?url=https://bigboss.cnptv2.workers.dev/live/abc123.m3u8"
   },
   {
     "id": "ios4",
